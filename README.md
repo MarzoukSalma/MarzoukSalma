@@ -17,7 +17,7 @@ salma = {
     "building" : "Digital Twin industrial monitoring platform",
     "teaching" : "10+ AI workshops · 50+ students @ CS Club",
     "exploring": ["Cloud infrastructure", "MLOps pipelines"],
-    "open_to"  : "PFA internship in AI / Data / MLOps "
+    "open_to"  : "PFE internship in AI / Data / MLOps "
 }
 ```
 
